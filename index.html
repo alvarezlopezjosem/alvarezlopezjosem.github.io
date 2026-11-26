@@ -30,6 +30,13 @@
 				.intro-name,.intro-links{text-align:center !important;}
 				.intro-name{margin:4px 0 8px 0;}
 			}
+			/* img-zoom: hover zoom for profile photo and news images (add class="news-img" to future news images) */
+			img.profile-photo,img.news-img{transition:transform 0.3s ease,box-shadow 0.3s ease;}
+			img.news-img{width:350px;max-width:100%;height:auto;border-radius:10px;cursor:pointer;}
+			@media (hover:hover) and (min-width:601px){
+				img.profile-photo{transform-origin:top left;}
+				img.profile-photo:hover,img.news-img:hover{transform:scale(2);position:relative;z-index:10;box-shadow:0 10px 30px rgba(0,0,0,0.3);}
+			}
 			.site-hero .site-motto{margin:10px 0 0 0;color:#ffffff;font-size:17px;font-weight:300;letter-spacing:0.02em;text-shadow:0 2px 6px rgba(0,0,0,0.6);}
 			.site-hero name{color:#ffffff;text-shadow:0 2px 6px rgba(0,0,0,0.6);}
 		</style>
@@ -657,9 +664,9 @@
 					<li class="ws-row"><span class="ws-name">ICLR</span><div class="ws-chips"><span class="ws-chip">2027</span></div></li>
 					<li class="ws-row"><span class="ws-name">CVPR</span><div class="ws-chips"><span class="ws-chip">2027</span></div></li>
 					<li class="ws-row"><span class="ws-name">NeurIPS</span><div class="ws-chips"><span class="ws-chip">2026</span><span class="ws-chip">2025</span><span class="ws-chip">2024</span></div></li>
-					<li class="ws-row"><span class="ws-name">ICML</span><div class="ws-chips"><span class="ws-chip">2026</span></div></li>
+					<li class="ws-row"><span class="ws-name">ICML</span><div class="ws-chips"><span class="ws-chip">2027</span><span class="ws-chip">2026</span></div></li>
 					<li class="ws-row"><span class="ws-name">IJCAI</span><div class="ws-chips"><span class="ws-chip">2026</span><span class="ws-chip">2025</span><span class="ws-chip">2022</span></div></li>
-					<li class="ws-row"><span class="ws-name">IEEE IV</span><div class="ws-chips"><span class="ws-chip">2026</span><span class="ws-chip">2025</span><span class="ws-chip">2024</span><span class="ws-chip">2023</span><span class="ws-chip">2022</span><span class="ws-chip">2021</span><span class="ws-chip">2020</span><span class="ws-chip">2019</span><span class="ws-chip">2018</span></div></li>
+					<li class="ws-row"><span class="ws-name">IEEE IV</span><div class="ws-chips"><span class="ws-chip">2027</span><span class="ws-chip">2026</span><span class="ws-chip">2025</span><span class="ws-chip">2024</span><span class="ws-chip">2023</span><span class="ws-chip">2022</span><span class="ws-chip">2021</span><span class="ws-chip">2020</span><span class="ws-chip">2019</span><span class="ws-chip">2018</span></div></li>
 					<li class="ws-row"><span class="ws-name">IEEE ITSC</span><div class="ws-chips"><span class="ws-chip">2026</span><span class="ws-chip">2018</span></div></li>
 					<li class="ws-row"><span class="ws-name">PAKDD</span><div class="ws-chips"><span class="ws-chip">2026</span></div></li>
 					<li class="ws-row"><span class="ws-name">ECCV</span><div class="ws-chips"><span class="ws-chip">2024</span></div></li>
